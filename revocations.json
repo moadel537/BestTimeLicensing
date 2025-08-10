@@ -1,0 +1,8 @@
+{
+  "revoked": [],
+  "blockedHwids": [],
+  "graceDaysDefault": 3,
+  "globalKillSwitch": false,
+  "minVersion": "1.0.0",
+  "message": "Contact support to renew your BestTime license."
+}
